@@ -21,8 +21,11 @@ DESCRIPTION
 
 ![output image](https://github.com/nitinsb/Unix-and-Shell-Programming-16CS33/blob/master/unix_assignment.png)
 1.The firstly we will create asmt file(which is by default i.e without mentioning option).
+
 2.Then we will create asmt1 with 'd' as a option then it will create a directory.
+
 3.ls - will provide those directories and file will identify the difference between the file and directory by 
   their colours 
+
 4.And by giving 'u' as option that will display the just name and when we check the directory that named file 
   not be present.
