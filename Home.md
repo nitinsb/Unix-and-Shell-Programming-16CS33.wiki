@@ -20,3 +20,4 @@ DESCRIPTION
               do not create anything; merely print a name (unsafe)
 
 ![output image](https://github.com/nitinsb/Unix-and-Shell-Programming-16CS33/blob/master/unix_assignment.png)
+1.The firstly we will
