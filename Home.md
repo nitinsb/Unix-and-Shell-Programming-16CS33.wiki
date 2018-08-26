@@ -1,4 +1,4 @@
-Welcome to the Unix-and-Shell-Programming-16CS33 wiki!
+![output image](https://github.com/nitinsb/Unix-and-Shell-Programming-16CS33/blob/master/unix_assignment.png)Welcome to the Unix-and-Shell-Programming-16CS33 wiki!
 Command:- 
 NAME
        mktemp - create a temporary file or directory
@@ -19,3 +19,4 @@ DESCRIPTION
        -u, --dry-run
               do not create anything; merely print a name (unsafe)
 
+![output image](https://github.com/nitinsb/Unix-and-Shell-Programming-16CS33/blob/master/unix_assignment.png)
