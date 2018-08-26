@@ -1,4 +1,4 @@
-![output image](https://github.com/nitinsb/Unix-and-Shell-Programming-16CS33/blob/master/unix_assignment.png)Welcome to the Unix-and-Shell-Programming-16CS33 wiki!
+Welcome to the Unix-and-Shell-Programming-16CS33 wiki!
 Command:- 
 NAME
        mktemp - create a temporary file or directory
