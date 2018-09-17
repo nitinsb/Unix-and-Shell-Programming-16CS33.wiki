@@ -36,8 +36,7 @@ DESCRIPTION
 
 2.Then we will create asmt1 with 'd' as a option then it will create a directory.
 
-3.ls - will provide those directories and file will identify the difference between the file and directory by 
-  their colours 
+3.ls - will provide those directories and file present in it and the difference  between the file and directory will be noticed by their colours 
 
 4.And by giving 'u' as option that will display the just name and when we check the directory that named file 
   not be present.
